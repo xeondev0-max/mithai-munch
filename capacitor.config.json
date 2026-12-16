@@ -1,0 +1,8 @@
+{
+  "appId": "com.xeondev77.mithaimunch",
+  "appName": "Mithai Munch",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}
