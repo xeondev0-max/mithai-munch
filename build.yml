@@ -1,6 +1,6 @@
 name: Build Mithai Munch Android
 
-on:
+"on":
   workflow_dispatch:
 
 jobs:
