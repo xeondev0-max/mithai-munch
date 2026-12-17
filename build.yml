@@ -1,4 +1,4 @@
-name: Build Mithai Munch Android
+name:Build Mithai Munch Android
 
 on:
   workflow_dispatch:
